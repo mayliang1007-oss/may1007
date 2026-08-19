@@ -1,0 +1,3028 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta
+  name="description"
+  content="梁梅个人作品集｜法语专业｜新媒体运营｜短视频内容｜AI应用｜个人音乐IP"
+>
+
+<title>梁梅｜French × Content × AI</title>
+
+<style>
+
+:root {
+  --navy: #12385f;
+  --blue: #2563a6;
+  --blue-2: #397fbd;
+  --sky: #dcecf9;
+
+  --bg: #edf4fa;
+  --paper: #ffffff;
+  --soft: #f6f9fc;
+  --soft-blue: #eef6fd;
+
+  --ink: #173b63;
+  --text: #40566c;
+  --muted: #71869a;
+  --light: #9cafc1;
+
+  --line: #d9e6f1;
+
+  --max-width: 1180px;
+
+  --shadow:
+    0 25px 70px rgba(23, 65, 101, 0.10);
+
+  --shadow-small:
+    0 12px 35px rgba(23, 65, 101, 0.08);
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(66, 137, 194, 0.10),
+      transparent 28%
+    ),
+    var(--bg);
+
+  color: var(--ink);
+
+  font-family:
+    Inter,
+    "PingFang SC",
+    "Microsoft YaHei",
+    "Noto Sans SC",
+    Arial,
+    sans-serif;
+
+  line-height: 1.7;
+}
+
+
+img {
+  max-width: 100%;
+}
+
+
+button {
+  font: inherit;
+}
+
+
+/* =====================================================
+   页面
+===================================================== */
+
+.page {
+  width: min(calc(100% - 40px), var(--max-width));
+  margin: 35px auto;
+}
+
+
+/* =====================================================
+   顶部导航
+===================================================== */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 18px;
+  padding: 0 5px;
+}
+
+
+.brand {
+  color: var(--navy);
+
+  font-size: 11px;
+  font-weight: 900;
+
+  letter-spacing: 0.2em;
+}
+
+
+.nav-tags {
+  display: flex;
+  gap: 7px;
+}
+
+
+.nav-tags span {
+  padding: 4px 9px;
+
+  border: 1px solid var(--line);
+  border-radius: 999px;
+
+  background: rgba(255,255,255,.7);
+
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+
+/* =====================================================
+   主体
+===================================================== */
+
+.resume {
+  overflow: hidden;
+
+  background: var(--paper);
+
+  border: 1px solid #dce7f0;
+  border-radius: 26px;
+
+  box-shadow: var(--shadow);
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 62px 64px 58px;
+
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 78% 15%,
+      rgba(100, 170, 225, .28),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      rgba(255,255,255,.09),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #0d3155 0%,
+      #164b7c 48%,
+      #246da6 100%
+    );
+}
+
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 340px;
+  height: 340px;
+
+  right: -150px;
+  top: -160px;
+
+  border: 1px solid rgba(255,255,255,.14);
+
+  border-radius: 50%;
+}
+
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  right: 100px;
+  bottom: -160px;
+
+  border: 1px solid rgba(255,255,255,.09);
+
+  border-radius: 50%;
+}
+
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    190px;
+
+  gap: 65px;
+
+  align-items: center;
+}
+
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 20px;
+
+  color: #cfe6f8;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+
+.hero-label::before {
+  content: "";
+
+  width: 27px;
+  height: 1px;
+
+  background: #b8d9f2;
+}
+
+
+.hero h1 {
+  margin-bottom: 14px;
+
+  color: white;
+
+  font-size: clamp(55px, 7vw, 82px);
+
+  line-height: .9;
+
+  letter-spacing: -.07em;
+
+  font-weight: 900;
+}
+
+
+.hero-role {
+  margin-bottom: 23px;
+
+  color: #e7f3fc;
+
+  font-size: clamp(15px, 2vw, 20px);
+
+  font-weight: 650;
+}
+
+
+.hero-description {
+  max-width: 720px;
+
+  margin-bottom: 25px;
+
+  color: #c6dced;
+
+  font-size: 12px;
+
+  line-height: 2;
+}
+
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 7px;
+}
+
+
+.contact-item {
+  padding: 5px 10px;
+
+  border: 1px solid rgba(255,255,255,.18);
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,.08);
+
+  color: #e4f1fb;
+
+  font-size: 10px;
+
+  backdrop-filter: blur(10px);
+}
+
+
+/* =====================================================
+   证件照
+===================================================== */
+
+.portrait-wrap {
+  position: relative;
+
+  width: 190px;
+  height: 235px;
+
+  overflow: hidden;
+
+  border: 5px solid rgba(255,255,255,.82);
+
+  border-radius: 18px;
+
+  background: #eef5fb;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,.20);
+
+  cursor: zoom-in;
+}
+
+
+.portrait-wrap img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  background: #f3f7fa;
+}
+
+
+/* =====================================================
+   数据
+===================================================== */
+
+.stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  border-bottom: 1px solid var(--line);
+
+  background: #ffffff;
+}
+
+
+.stat {
+  position: relative;
+
+  padding: 29px 30px;
+
+  border-right: 1px solid var(--line);
+}
+
+
+.stat:last-child {
+  border-right: none;
+}
+
+
+.stat-number {
+  margin-bottom: 6px;
+
+  color: var(--blue);
+
+  font-size: 29px;
+
+  line-height: 1;
+
+  font-weight: 900;
+
+  letter-spacing: -.05em;
+}
+
+
+.stat-label {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+
+/* =====================================================
+   内容
+===================================================== */
+
+.content {
+  padding: 58px 64px 72px;
+}
+
+
+.section {
+  margin-bottom: 72px;
+}
+
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+
+  margin-bottom: 28px;
+}
+
+
+.section-title {
+  color: var(--navy);
+
+  font-size: 25px;
+
+  line-height: 1.2;
+
+  font-weight: 900;
+
+  letter-spacing: -.045em;
+}
+
+
+.section-index {
+  color: #9bb1c5;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: .18em;
+}
+
+
+/* =====================================================
+   教育
+===================================================== */
+
+.education-card {
+  padding: 28px 30px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 17px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbfe,
+      #edf5fb
+    );
+}
+
+
+.edu-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 14px;
+}
+
+
+.edu-school {
+  color: var(--navy);
+
+  font-size: 18px;
+
+  font-weight: 900;
+}
+
+
+.edu-major {
+  margin-top: 2px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+}
+
+
+.date {
+  white-space: nowrap;
+
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+
+.education-card ul,
+.experience-card ul,
+.project-info ul {
+  padding-left: 18px;
+}
+
+
+li {
+  margin-bottom: 7px;
+}
+
+
+/* =====================================================
+   技能
+===================================================== */
+
+.skills-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 13px;
+}
+
+
+.skill-card {
+  padding: 22px 23px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 15px;
+
+  background: #fff;
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease;
+}
+
+
+.skill-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #b9d1e4;
+
+  box-shadow: var(--shadow-small);
+}
+
+
+.skill-name {
+  margin-bottom: 6px;
+
+  color: var(--navy);
+
+  font-size: 13px;
+
+  font-weight: 900;
+}
+
+
+.skill-text {
+  color: var(--muted);
+
+  font-size: 10px;
+
+  line-height: 1.9;
+}
+
+
+.skill-tools {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 5px;
+
+  margin-top: 10px;
+}
+
+
+.tool {
+  padding: 3px 7px;
+
+  border-radius: 5px;
+
+  background: var(--soft-blue);
+
+  color: var(--blue);
+
+  font-size: 8px;
+
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   工作经历
+===================================================== */
+
+.experience-card {
+  display: grid;
+
+  grid-template-columns:
+    190px
+    minmax(0,1fr);
+
+  gap: 30px;
+
+  padding: 29px 0;
+
+  border-top: 1px solid var(--line);
+}
+
+
+.experience-card:first-child {
+  padding-top: 0;
+
+  border-top: none;
+}
+
+
+.experience-meta {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+
+.experience-meta strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: var(--navy);
+
+  font-size: 13px;
+
+  font-weight: 900;
+}
+
+
+.experience-title {
+  margin-bottom: 10px;
+
+  color: var(--blue);
+
+  font-size: 17px;
+
+  font-weight: 900;
+}
+
+
+.experience-card li {
+  color: var(--text);
+
+  font-size: 11px;
+}
+
+
+/* =====================================================
+   项目
+===================================================== */
+
+.project-card {
+  overflow: hidden;
+
+  margin-bottom: 24px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 20px;
+
+  background: white;
+
+  box-shadow:
+    0 8px 25px rgba(26, 70, 108, .04);
+}
+
+
+.project-main {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0,1fr)
+    390px;
+
+  min-height: 330px;
+}
+
+
+.project-info {
+  padding: 34px;
+}
+
+
+.project-tag {
+  display: inline-flex;
+
+  margin-bottom: 14px;
+
+  padding: 5px 9px;
+
+  border-radius: 6px;
+
+  background: var(--blue);
+
+  color: white;
+
+  font-size: 8px;
+
+  font-weight: 900;
+
+  letter-spacing: .05em;
+}
+
+
+.project-title {
+  margin-bottom: 3px;
+
+  color: var(--navy);
+
+  font-size: 21px;
+
+  font-weight: 900;
+
+  letter-spacing: -.03em;
+}
+
+
+.project-date {
+  margin-bottom: 18px;
+
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+
+.project-info li {
+  color: var(--text);
+
+  font-size: 10px;
+
+  line-height: 1.9;
+}
+
+
+.project-result {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 6px;
+
+  margin-top: 17px;
+}
+
+
+.result-chip {
+  padding: 5px 8px;
+
+  border: 1px solid #d7e7f3;
+
+  border-radius: 6px;
+
+  background: var(--soft-blue);
+
+  color: var(--blue);
+
+  font-size: 8px;
+
+  font-weight: 900;
+}
+
+
+/* =====================================================
+   项目图片
+===================================================== */
+
+.project-visual {
+  position: relative;
+
+  min-height: 330px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #edf5fb,
+      #dcebf7
+    );
+
+  cursor: zoom-in;
+}
+
+
+.project-visual img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  background: #edf4f9;
+
+  transition:
+    transform .45s ease;
+}
+
+
+.project-visual:hover img {
+  transform: scale(1.025);
+}
+
+
+.visual-label {
+  position: absolute;
+
+  left: 15px;
+  bottom: 15px;
+
+  padding: 6px 9px;
+
+  border-radius: 6px;
+
+  background: rgba(13, 49, 85, .88);
+
+  color: white;
+
+  font-size: 8px;
+
+  backdrop-filter: blur(10px);
+}
+
+
+/* =====================================================
+   校园经历
+===================================================== */
+
+.campus-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3,1fr);
+
+  gap: 14px;
+}
+
+
+.campus-card {
+  min-height: 190px;
+
+  padding: 24px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fff,
+      #f5f9fc
+    );
+}
+
+
+.campus-role {
+  margin-bottom: 4px;
+
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+
+.campus-title {
+  margin-bottom: 11px;
+
+  color: var(--navy);
+
+  font-size: 15px;
+
+  font-weight: 900;
+}
+
+
+.campus-card p {
+  color: var(--text);
+
+  font-size: 9px;
+
+  line-height: 1.9;
+}
+
+
+/* =====================================================
+   获奖
+===================================================== */
+
+.awards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2,1fr);
+
+  border-top: 1px solid var(--line);
+}
+
+
+.award {
+  padding: 16px 0;
+
+  margin-right: 25px;
+
+  border-bottom: 1px solid var(--line);
+}
+
+
+.award strong {
+  color: var(--navy);
+
+  font-size: 10px;
+
+  font-weight: 900;
+}
+
+
+.award span {
+  display: block;
+
+  margin-top: 2px;
+
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+
+/* =====================================================
+   个人优势
+===================================================== */
+
+.advantages {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2,1fr);
+
+  gap: 13px;
+}
+
+
+.advantage {
+  padding: 24px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbfd,
+      #eef6fc
+    );
+}
+
+
+.advantage-title {
+  margin-bottom: 7px;
+
+  color: var(--blue);
+
+  font-size: 12px;
+
+  font-weight: 900;
+}
+
+
+.advantage-text {
+  color: var(--text);
+
+  font-size: 9px;
+
+  line-height: 1.9;
+}
+
+
+/* =====================================================
+   联系区域
+===================================================== */
+
+.contact-section {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(122,190,232,.25),
+      transparent 28%
+    ),
+    linear-gradient(
+      135deg,
+      #12385f,
+      #246fa8
+    );
+
+  color: white;
+}
+
+
+.contact-section::after {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+  height: 250px;
+
+  right: -120px;
+  bottom: -150px;
+
+  border: 1px solid rgba(255,255,255,.13);
+
+  border-radius: 50%;
+}
+
+
+.contact-small {
+  margin-bottom: 8px;
+
+  color: #bcdcf3;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: .16em;
+}
+
+
+.contact-title {
+  margin-bottom: 10px;
+
+  font-size: 31px;
+
+  line-height: 1.1;
+
+  font-weight: 900;
+
+  letter-spacing: -.05em;
+}
+
+
+.contact-description {
+  max-width: 650px;
+
+  margin-bottom: 19px;
+
+  color: #d0e5f5;
+
+  font-size: 10px;
+}
+
+
+.contact-email {
+  display: inline-flex;
+
+  padding: 8px 13px;
+
+  border: 1px solid rgba(255,255,255,.2);
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,.08);
+
+  color: white;
+
+  font-size: 10px;
+}
+
+
+/* =====================================================
+   Footer
+===================================================== */
+
+.footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 27px 64px;
+
+  border-top: 1px solid var(--line);
+
+  color: #94aabd;
+
+  font-size: 8px;
+}
+
+
+/* =====================================================
+   图片加载失败
+===================================================== */
+
+.image-fallback {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  min-height: 180px;
+
+  padding: 20px;
+
+  text-align: center;
+
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #eef4f8,
+      #eef4f8 10px,
+      #e7eef4 10px,
+      #e7eef4 20px
+    );
+
+  color: #7f93a5;
+}
+
+
+.image-fallback strong {
+  color: #60778b;
+
+  font-size: 11px;
+}
+
+
+.image-fallback small {
+  margin-top: 3px;
+
+  font-size: 8px;
+}
+
+
+/* =====================================================
+   Lightbox
+===================================================== */
+
+.lightbox {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 9999;
+
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 35px;
+
+  background: rgba(7, 24, 41, .93);
+
+  cursor: zoom-out;
+}
+
+
+.lightbox.active {
+  display: flex;
+}
+
+
+.lightbox img {
+  max-width: 94vw;
+  max-height: 90vh;
+
+  object-fit: contain;
+
+  border-radius: 8px;
+
+  box-shadow:
+    0 30px 100px rgba(0,0,0,.45);
+}
+
+
+.lightbox-close {
+  position: fixed;
+
+  top: 20px;
+  right: 25px;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(255,255,255,.3);
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.08);
+
+  color: white;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   平板
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .page {
+    width: min(calc(100% - 24px), var(--max-width));
+
+    margin: 20px auto;
+  }
+
+
+  .hero,
+  .content {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+
+  .project-main {
+    grid-template-columns: 1fr;
+  }
+
+
+  .project-visual {
+    min-height: 350px;
+  }
+
+
+  .campus-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+  .stat:nth-child(2) {
+    border-right: none;
+  }
+
+
+  .stat:nth-child(-n+2) {
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+
+/* =====================================================
+   手机
+===================================================== */
+
+@media (max-width: 680px) {
+
+  .page {
+    width: 100%;
+
+    margin: 0;
+  }
+
+
+  .topbar {
+    display: none;
+  }
+
+
+  .resume {
+    border-left: none;
+    border-right: none;
+
+    border-radius: 0;
+  }
+
+
+  .hero {
+    padding: 35px 22px;
+  }
+
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+
+    gap: 24px;
+  }
+
+
+  .portrait-wrap {
+    order: -1;
+
+    width: 125px;
+    height: 155px;
+  }
+
+
+  .hero h1 {
+    font-size: 51px;
+  }
+
+
+  .hero-role {
+    font-size: 15px;
+  }
+
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+  .stat {
+    padding: 20px 17px;
+  }
+
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+
+  .content {
+    padding: 40px 22px 50px;
+  }
+
+
+  .section {
+    margin-bottom: 52px;
+  }
+
+
+  .section-title {
+    font-size: 21px;
+  }
+
+
+  .skills-grid,
+  .advantages,
+  .awards {
+    grid-template-columns: 1fr;
+  }
+
+
+  .experience-card {
+    grid-template-columns: 1fr;
+
+    gap: 8px;
+  }
+
+
+  .experience-meta {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+  }
+
+
+  .experience-meta strong {
+    margin-bottom: 0;
+  }
+
+
+  .project-info {
+    padding: 24px;
+  }
+
+
+  .project-visual {
+    min-height: 290px;
+  }
+
+
+  .campus-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .contact-section {
+    padding: 30px 24px;
+  }
+
+
+  .contact-title {
+    font-size: 26px;
+  }
+
+
+  .footer {
+    flex-direction: column;
+
+    padding: 23px 22px;
+  }
+}
+
+
+/* =====================================================
+   打印 PDF
+===================================================== */
+
+@media print {
+
+  @page {
+    size: A4;
+
+    margin: 11mm;
+  }
+
+
+  body {
+    background: white;
+  }
+
+
+  .page {
+    width: 100%;
+
+    margin: 0;
+  }
+
+
+  .resume {
+    border: none;
+
+    border-radius: 0;
+
+    box-shadow: none;
+  }
+
+
+  .topbar,
+  .lightbox {
+    display: none !important;
+  }
+
+
+  .hero {
+    padding: 18px 0 22px;
+
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+
+  .content {
+    padding: 25px 0;
+  }
+
+
+  .section {
+    margin-bottom: 32px;
+  }
+
+
+  .project-card,
+  .education-card,
+  .skill-card,
+  .campus-card,
+  .advantage {
+    break-inside: avoid;
+  }
+
+
+  .portrait-wrap {
+    width: 125px;
+    height: 155px;
+  }
+
+
+  .project-main {
+    grid-template-columns:
+      minmax(0,1fr)
+      245px;
+  }
+
+
+  .project-visual {
+    min-height: 220px;
+  }
+
+
+  .footer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="page">
+
+
+  <header class="topbar">
+
+    <div class="brand">
+      LIANG MEI / PORTFOLIO
+    </div>
+
+    <div class="nav-tags">
+      <span>French</span>
+      <span>Content</span>
+      <span>AI</span>
+    </div>
+
+  </header>
+
+
+  <main class="resume" id="resumeRoot"></main>
+
+
+</div>
+
+
+<!-- 图片放大 -->
+
+<div
+  class="lightbox"
+  id="lightbox"
+  aria-hidden="true"
+>
+
+  <button
+    class="lightbox-close"
+    id="lightboxClose"
+    aria-label="关闭图片"
+  >
+    ×
+  </button>
+
+  <img
+    id="lightboxImage"
+    src=""
+    alt="图片放大查看"
+  >
+
+</div>
+
+
+<script>
+
+
+/* =====================================================
+   简历数据
+===================================================== */
+
+const resume = {
+
+  name: "梁梅",
+
+  role:
+    "法语专业本科生｜新媒体运营｜短视频内容｜AI应用｜个人IP",
+
+  email:
+    "mayliang2026@163.com",
+
+  school:
+    "河北地质大学",
+
+  major:
+    "法语专业",
+
+  educationDate:
+    "2025.09 – 2029.06",
+
+
+  links: {
+
+    website: "待补",
+
+    github: "待补",
+
+    linkedin: "待补"
+
+  },
+
+
+  /* 本地图片 */
+
+  images: {
+
+    portrait:
+      "./portrait.jpg",
+
+    douyin:
+      "./douyin.jpg",
+
+    guitar:
+      "./guitar.jpg"
+
+  },
+
+
+  /* 数据 */
+
+  stats: [
+
+    {
+      number: "30万+",
+      label: "个人IP单条最高播放"
+    },
+
+    {
+      number: "91.4万+",
+      label: "网易云音乐累计播放"
+    },
+
+    {
+      number: "49.8万+",
+      label: "线上狂欢节节目累计获赞"
+    },
+
+    {
+      number: "4人",
+      label: "入行一周招募大学生"
+    }
+
+  ],
+
+
+  /* 教育 */
+
+  education: [
+
+    "主修法语语言及相关专业课程，具备良好的语言表达、跨文化沟通与信息处理能力。",
+
+    "积极参与校园组织、艺术活动、志愿服务及内容创作，持续积累新媒体运营、活动执行、团队协作与项目实践经验。",
+
+    "结合专业学习与个人兴趣，主动拓展AI工具、短视频制作、内容运营及个人IP打造等复合技能。"
+
+  ],
+
+
+  /* 技能 */
+
+  skills: [
+
+    {
+      name: "新媒体运营",
+
+      text:
+        "具备微信公众号、抖音、小红书、微博、网易云音乐等平台运营经验，熟悉内容策划、选题、文案、发布及数据复盘。",
+
+      tools: [
+        "微信公众号",
+        "抖音",
+        "小红书",
+        "微博"
+      ]
+    },
+
+
+    {
+      name: "内容创作",
+
+      text:
+        "具备短视频文案策划、脚本撰写、剪辑及账号内容运营能力，能够结合热点优化内容表达与传播效果。",
+
+      tools: [
+        "选题",
+        "脚本",
+        "文案",
+        "短视频"
+      ]
+    },
+
+
+    {
+      name: "视觉设计",
+
+      text:
+        "能够独立完成公众号排版、活动海报及宣传物料设计。",
+
+      tools: [
+        "Canva",
+        "秀米"
+      ]
+    },
+
+
+    {
+      name: "视频剪辑",
+
+      text:
+        "能够完成短视频剪辑、素材整合、节奏调整、字幕包装及成片制作。",
+
+      tools: [
+        "剪映"
+      ]
+    },
+
+
+    {
+      name: "办公软件",
+
+      text:
+        "具备文档整理、数据处理、PPT制作及信息汇总能力。",
+
+      tools: [
+        "Microsoft Office",
+        "WPS"
+      ]
+    },
+
+
+    {
+      name: "AI应用",
+
+      text:
+        "具备Coze智能体搭建、AI辅助内容创作、AI工具应用及个人网站搭建经验。",
+
+      tools: [
+        "Coze",
+        "AI工具",
+        "个人网站"
+      ]
+    },
+
+
+    {
+      name: "语言能力",
+
+      text:
+        "法语专业学习背景，具备基础法语听说读写能力；中文表达及内容写作能力较强。",
+
+      tools: [
+        "法语",
+        "中文写作"
+      ]
+    }
+
+  ],
+
+
+  /* 工作 */
+
+  work: [
+
+    {
+
+      company:
+        "风浪文化科技有限公司",
+
+      title:
+        "短视频文案剪辑",
+
+      date:
+        "2025.10 – 至今",
+
+      points: [
+
+        "负责“阿文office”短视频内容生产，覆盖选题、文案、素材整理、剪辑及发布前优化等环节，参与内容全流程制作。",
+
+        "根据热点趋势及平台内容生态进行选题策划，优化文案表达与标题结构，增强内容的网感与传播属性。",
+
+        "使用剪映完成视频剪辑、节奏调整、字幕包装及素材整合，根据不同内容类型优化视频观看体验。",
+
+        "持续关注视频数据反馈，根据播放、互动等表现调整内容方向，助力账号平均播放量提升【待补具体数据】。",
+
+        "与团队协作完成日常内容生产，在保证更新效率的同时提升视频内容质量及账号运营稳定性。"
+
+      ]
+
+    },
+
+
+    {
+
+      company:
+        "四川华予星辰科技有限公司",
+
+      title:
+        "校园高级合伙人",
+
+      date:
+        "2026.02 – 2026.03",
+
+      points: [
+
+        "完成电脑产品销售培训及实习，快速掌握基础销售逻辑、客户需求分析及产品方案推荐方法。",
+
+        "通过抖音平台引流获客，结合评论区互动、私信答疑等方式进行客户沟通，持续挖掘潜在客户需求。",
+
+        "使用公司员工配置表及产品信息，为客户匹配电脑配置方案，完成从流量获取—需求沟通—方案推荐—成交转化的完整销售链路。",
+
+        "入行一周内招募4名大学生参与校园销售推广，并在一天内完成台式电脑开单，验证个人获客与转化能力。",
+
+        "对自身销售方式进行持续总结与复盘，逐步形成以内容引流+私域沟通+需求匹配为核心的销售思路。"
+
+      ]
+
+    }
+
+  ],
+
+
+  /* 项目 */
+
+  projects: [
+
+    {
+
+      type:
+        "PERSONAL IP",
+
+      title:
+        "个人自媒体IP｜翻唱内容创作者",
+
+      date:
+        "2022 – 至今",
+
+      image:
+        "douyin",
+
+      imageAlt:
+        "梁梅抖音个人主页截图",
+
+      label:
+        "抖音个人主页 · 个人IP运营",
+
+      points: [
+
+        "持续运营抖音、小红书、微博、网易云音乐等多个内容平台，围绕翻唱、音乐内容及个人IP进行长期创作与运营。",
+
+        "独立完成选题、歌曲演唱、素材整合、视频拍摄/剪辑及内容发布，形成较完整的个人内容生产能力。",
+
+        "单条视频最高播放量达到30万+，持续积累平台内容运营及用户互动经验。",
+
+        "网易云音乐歌曲累计播放量达到91.4万+，具备长期内容输出及用户沉淀能力。",
+
+        "参与2026年风浪文化科技有限公司线上马年狂欢节，独立完成素材整合、歌曲演唱及视频剪辑制作，直播观看人数近2,000人、累计获赞49.8万+，最终凭节目《三十二段留言》获得第一名。"
+
+      ],
+
+      results: [
+
+        "30万+ 单条最高播放",
+
+        "91.4万+ 网易云累计播放",
+
+        "49.8万+ 累计获赞",
+
+        "节目第一名"
+
+      ]
+
+    },
+
+
+    {
+
+      type:
+        "NEW MEDIA",
+
+      title:
+        "学院微信公众号运营项目",
+
+      date:
+        "2025.10 – 至今",
+
+      image:
+        "guitar",
+
+      imageAlt:
+        "梁梅弹吉他舞台活动照片",
+
+      label:
+        "音乐活动 · 内容创作",
+
+      points: [
+
+        "作为学院学生会新媒体部成员，参与学院微信公众号日常运营及校园活动宣传。",
+
+        "定期完成活动推文策划与发布，累计完成4篇活动推文，根据活动主题优化内容结构及视觉呈现。",
+
+        "使用秀米进行公众号排版，结合图文层级、字体及版式优化信息呈现，提高内容可读性。",
+
+        "使用Canva完成8张活动宣传海报，负责从主题理解、视觉设计到成品输出的完整流程。",
+
+        "通过图文内容与视觉物料协同宣传，提升学院活动传播效果，相关活动宣传曝光度提升约40%。"
+
+      ],
+
+      results: [
+
+        "4篇 活动推文",
+
+        "8张 宣传海报",
+
+        "约40% 曝光提升"
+
+      ]
+
+    }
+
+  ],
+
+
+  /* 校园 */
+
+  campus: [
+
+    {
+
+      role:
+        "河北地质大学院学生会",
+
+      title:
+        "新媒体部员",
+
+      text:
+        "参与学院公众号日常运营，负责活动内容整理、推文制作、排版及视觉物料设计。累计参与制作4篇活动推文、8张活动海报，使用秀米、Canva完成内容与视觉呈现。"
+
+    },
+
+
+    {
+
+      role:
+        "河北地质大学大学生艺术团",
+
+      title:
+        "阳光合唱团成员",
+
+      text:
+        "坚持参加每周团训及加训，保持训练全勤。积极参与校内外文艺活动及舞台演出，参加河北省“闪光有你”节目海选、新生才艺大赛、学校新年迎新晚会及挑战杯、毕业晚会等大型校园活动。"
+
+    },
+
+
+    {
+
+      role:
+        "河北地质大学青年志愿者协会",
+
+      title:
+        "振乡支教部员",
+
+      text:
+        "参与振乡支教相关志愿服务及公益活动，累计参与校内外志愿活动10+次。担任“十佳歌手”等大型活动志愿者，负责观众接待、选手签到及现场指引。"
+
+    }
+
+  ],
+
+
+  /* 奖项 */
+
+  awards: [
+
+    ["阿里达摩院", "人工智能高级训练师证书"],
+
+    ["2025—2026学年", "优秀团员"],
+
+    ["2025年9月—2026年6月", "青年志愿者协会标杆部员"],
+
+    ["校语言文字大赛", "三等奖"],
+
+    ["院宿舍风采大赛", "三等奖"],
+
+    ["2026年线上马年狂欢节", "节目第一名"],
+
+    ["河北省“闪光有你”节目海选", "参演"],
+
+    ["校新生才艺大赛", "参演"],
+
+    ["校新年迎新晚会", "合唱成员"],
+
+    ["挑战杯、毕业晚会等", "校园大型活动演出成员"]
+
+  ],
+
+
+  /* 优势 */
+
+  advantages: [
+
+    {
+
+      title:
+        "内容能力",
+
+      text:
+        "长期运营个人音乐IP，拥有多平台内容创作经验，网易云音乐累计播放量91.4万+，具备从内容生产到平台传播的完整实践经验。"
+
+    },
+
+
+    {
+
+      title:
+        "新媒体能力",
+
+      text:
+        "具备公众号、短视频及社交媒体运营经验，能够独立完成选题—文案—设计—剪辑—发布—复盘。"
+
+    },
+
+
+    {
+
+      title:
+        "商业转化能力",
+
+      text:
+        "具备真实销售实践经验，能够通过短视频平台进行获客，并完成客户沟通、需求分析及产品转化。"
+
+    },
+
+
+    {
+
+      title:
+        "AI应用能力",
+
+      text:
+        "获得人工智能高级训练师证书，具备Coze智能体、AI工具及个人网站应用经验，能够主动探索AI辅助内容生产与工作效率提升。"
+
+    },
+
+
+    {
+
+      title:
+        "执行与协作能力",
+
+      text:
+        "长期参与学生会、艺术团、志愿者协会等校园组织，在大型活动中承担现场执行及团队协作任务，具备较强的责任意识与沟通能力。"
+
+    }
+
+  ]
+
+};
+
+
+/* =====================================================
+   工具
+===================================================== */
+
+function escapeHTML(value) {
+
+  return String(value)
+
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+
+}
+
+
+function createImage(src, alt, eager = false) {
+
+  return `
+    <img
+      src="${escapeHTML(src)}"
+      alt="${escapeHTML(alt)}"
+      loading="${eager ? "eager" : "lazy"}"
+      decoding="async"
+    >
+  `;
+
+}
+
+
+/* =====================================================
+   Hero
+===================================================== */
+
+function renderHero() {
+
+  return `
+
+    <section class="hero">
+
+      <div class="hero-grid">
+
+        <div>
+
+          <div class="hero-label">
+            FRENCH × CONTENT × AI
+          </div>
+
+          <h1>
+            ${escapeHTML(resume.name)}
+          </h1>
+
+          <div class="hero-role">
+            ${escapeHTML(resume.role)}
+          </div>
+
+          <p class="hero-description">
+            法语专业本科生，持续积累新媒体运营、短视频内容、
+            个人音乐IP及AI应用实践。具备从内容策划、文案、
+            视觉设计、视频剪辑到平台运营与商业转化的复合型实践能力。
+          </p>
+
+          <div class="contact-row">
+
+            <span class="contact-item">
+              ${escapeHTML(resume.email)}
+            </span>
+
+            <span class="contact-item">
+              ${escapeHTML(resume.school)}
+            </span>
+
+            <span class="contact-item">
+              ${escapeHTML(resume.major)}
+            </span>
+
+            <span class="contact-item">
+              ${escapeHTML(resume.educationDate)}
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div
+          class="portrait-wrap zoomable"
+          data-image="${escapeHTML(resume.images.portrait)}"
+        >
+
+          ${createImage(
+            resume.images.portrait,
+            "梁梅个人证件照",
+            true
+          )}
+
+        </div>
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   数据
+===================================================== */
+
+function renderStats() {
+
+  return `
+
+    <section class="stats">
+
+      ${resume.stats.map(item => `
+
+        <div class="stat">
+
+          <div class="stat-number">
+            ${escapeHTML(item.number)}
+          </div>
+
+          <div class="stat-label">
+            ${escapeHTML(item.label)}
+          </div>
+
+        </div>
+
+      `).join("")}
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   教育
+===================================================== */
+
+function renderEducation() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          教育背景
+        </h2>
+
+        <span class="section-index">
+          01 / EDUCATION
+        </span>
+
+      </div>
+
+
+      <div class="education-card">
+
+        <div class="edu-top">
+
+          <div>
+
+            <div class="edu-school">
+              ${escapeHTML(resume.school)}
+            </div>
+
+            <div class="edu-major">
+              ${escapeHTML(resume.major)}
+            </div>
+
+          </div>
+
+          <div class="date">
+            ${escapeHTML(resume.educationDate)}
+          </div>
+
+        </div>
+
+
+        <ul>
+
+          ${resume.education.map(item => `
+
+            <li>
+              ${escapeHTML(item)}
+            </li>
+
+          `).join("")}
+
+        </ul>
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   技能
+===================================================== */
+
+function renderSkills() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          专业技能
+        </h2>
+
+        <span class="section-index">
+          02 / SKILLS
+        </span>
+
+      </div>
+
+
+      <div class="skills-grid">
+
+        ${resume.skills.map(skill => `
+
+          <div class="skill-card">
+
+            <div class="skill-name">
+              ${escapeHTML(skill.name)}
+            </div>
+
+            <div class="skill-text">
+              ${escapeHTML(skill.text)}
+            </div>
+
+            <div class="skill-tools">
+
+              ${skill.tools.map(tool => `
+
+                <span class="tool">
+                  ${escapeHTML(tool)}
+                </span>
+
+              `).join("")}
+
+            </div>
+
+          </div>
+
+        `).join("")}
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   工作
+===================================================== */
+
+function renderWork() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          工作 / 实习经历
+        </h2>
+
+        <span class="section-index">
+          03 / EXPERIENCE
+        </span>
+
+      </div>
+
+
+      ${resume.work.map(item => `
+
+        <article class="experience-card">
+
+          <div class="experience-meta">
+
+            <strong>
+              ${escapeHTML(item.company)}
+            </strong>
+
+            <span>
+              ${escapeHTML(item.date)}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <div class="experience-title">
+              ${escapeHTML(item.title)}
+            </div>
+
+
+            <ul>
+
+              ${item.points.map(point => `
+
+                <li>
+                  ${escapeHTML(point)}
+                </li>
+
+              `).join("")}
+
+            </ul>
+
+          </div>
+
+        </article>
+
+      `).join("")}
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   项目
+===================================================== */
+
+function renderProjects() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          项目经历
+        </h2>
+
+        <span class="section-index">
+          04 / PROJECTS
+        </span>
+
+      </div>
+
+
+      ${resume.projects.map(project => {
+
+        const image =
+          resume.images[project.image];
+
+        return `
+
+          <article class="project-card">
+
+            <div class="project-main">
+
+              <div class="project-info">
+
+                <div class="project-tag">
+                  ${escapeHTML(project.type)}
+                </div>
+
+                <h3 class="project-title">
+                  ${escapeHTML(project.title)}
+                </h3>
+
+                <div class="project-date">
+                  ${escapeHTML(project.date)}
+                </div>
+
+
+                <ul>
+
+                  ${project.points.map(point => `
+
+                    <li>
+                      ${escapeHTML(point)}
+                    </li>
+
+                  `).join("")}
+
+                </ul>
+
+
+                <div class="project-result">
+
+                  ${project.results.map(result => `
+
+                    <span class="result-chip">
+                      ${escapeHTML(result)}
+                    </span>
+
+                  `).join("")}
+
+                </div>
+
+              </div>
+
+
+              <div
+                class="project-visual zoomable"
+                data-image="${escapeHTML(image)}"
+              >
+
+                ${createImage(
+                  image,
+                  project.imageAlt
+                )}
+
+                <div class="visual-label">
+                  ${escapeHTML(project.label)}
+                </div>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        `;
+
+      }).join("")}
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   校园
+===================================================== */
+
+function renderCampus() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          校园经历
+        </h2>
+
+        <span class="section-index">
+          05 / CAMPUS
+        </span>
+
+      </div>
+
+
+      <div class="campus-grid">
+
+        ${resume.campus.map(item => `
+
+          <article class="campus-card">
+
+            <div class="campus-role">
+              ${escapeHTML(item.role)}
+            </div>
+
+            <div class="campus-title">
+              ${escapeHTML(item.title)}
+            </div>
+
+            <p>
+              ${escapeHTML(item.text)}
+            </p>
+
+          </article>
+
+        `).join("")}
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   奖项
+===================================================== */
+
+function renderAwards() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          获奖与证书
+        </h2>
+
+        <span class="section-index">
+          06 / AWARDS
+        </span>
+
+      </div>
+
+
+      <div class="awards">
+
+        ${resume.awards.map(item => `
+
+          <div class="award">
+
+            <strong>
+              ${escapeHTML(item[0])}
+            </strong>
+
+            <span>
+              ${escapeHTML(item[1])}
+            </span>
+
+          </div>
+
+        `).join("")}
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   优势
+===================================================== */
+
+function renderAdvantages() {
+
+  return `
+
+    <section class="section">
+
+      <div class="section-header">
+
+        <h2 class="section-title">
+          个人优势
+        </h2>
+
+        <span class="section-index">
+          07 / ABOUT
+        </span>
+
+      </div>
+
+
+      <div class="advantages">
+
+        ${resume.advantages.map(item => `
+
+          <div class="advantage">
+
+            <div class="advantage-title">
+              ${escapeHTML(item.title)}
+            </div>
+
+            <div class="advantage-text">
+              ${escapeHTML(item.text)}
+            </div>
+
+          </div>
+
+        `).join("")}
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   联系
+===================================================== */
+
+function renderContact() {
+
+  return `
+
+    <section class="section">
+
+      <div class="contact-section">
+
+        <div class="contact-small">
+          LET'S CONNECT
+        </div>
+
+        <div class="contact-title">
+          Let's create something.
+        </div>
+
+        <p class="contact-description">
+          法语 × 内容创作 × 新媒体 × AI。
+          期待在内容、品牌、运营与创意项目中继续探索。
+        </p>
+
+        <div class="contact-email">
+          ${escapeHTML(resume.email)}
+        </div>
+
+      </div>
+
+    </section>
+
+  `;
+
+}
+
+
+/* =====================================================
+   Footer
+===================================================== */
+
+function renderFooter() {
+
+  return `
+
+    <footer class="footer">
+
+      <span>
+        LIANG MEI · PERSONAL PORTFOLIO
+      </span>
+
+      <span>
+        FRENCH × CONTENT × AI · 2026
+      </span>
+
+    </footer>
+
+  `;
+
+}
+
+
+/* =====================================================
+   总渲染
+===================================================== */
+
+function renderResume() {
+
+  const root =
+    document.getElementById("resumeRoot");
+
+
+  root.innerHTML = `
+
+    ${renderHero()}
+
+    ${renderStats()}
+
+    <div class="content">
+
+      ${renderEducation()}
+
+      ${renderSkills()}
+
+      ${renderWork()}
+
+      ${renderProjects()}
+
+      ${renderCampus()}
+
+      ${renderAwards()}
+
+      ${renderAdvantages()}
+
+      ${renderContact()}
+
+    </div>
+
+    ${renderFooter()}
+
+  `;
+
+
+  bindImageErrors();
+
+  bindLightbox();
+
+}
+
+
+/* =====================================================
+   图片加载失败
+===================================================== */
+
+function bindImageErrors() {
+
+  document
+    .querySelectorAll("img")
+    .forEach(img => {
+
+      img.addEventListener(
+        "error",
+        function() {
+
+          const parent =
+            this.parentElement;
+
+          this.style.display = "none";
+
+
+          if (
+            !parent.querySelector(
+              ".image-fallback"
+            )
+          ) {
+
+            const file =
+              this.getAttribute("src")
+                .split("/")
+                .pop();
+
+
+            parent.insertAdjacentHTML(
+              "beforeend",
+              `
+                <div class="image-fallback">
+
+                  <strong>
+                    图片暂时无法加载
+                  </strong>
+
+                  <small>
+                    请确认图片与 index.html
+                    位于同一文件夹
+                  </small>
+
+                  <small>
+                    ${escapeHTML(file)}
+                  </small>
+
+                </div>
+              `
+            );
+
+          }
+
+        }
+      );
+
+    });
+
+}
+
+
+/* =====================================================
+   Lightbox
+===================================================== */
+
+function bindLightbox() {
+
+  const lightbox =
+    document.getElementById(
+      "lightbox"
+    );
+
+
+  const lightboxImage =
+    document.getElementById(
+      "lightboxImage"
+    );
+
+
+  const close =
+    document.getElementById(
+      "lightboxClose"
+    );
+
+
+  document
+    .querySelectorAll(".zoomable")
+    .forEach(item => {
+
+      item.addEventListener(
+        "click",
+        function(event) {
+
+          const image =
+            this.querySelector("img");
+
+
+          if (
+            !image ||
+            image.style.display === "none"
+          ) {
+            return;
+          }
+
+
+          lightboxImage.src =
+            image.src;
+
+
+          lightboxImage.alt =
+            image.alt;
+
+
+          lightbox.classList.add(
+            "active"
+          );
+
+
+          lightbox.setAttribute(
+            "aria-hidden",
+            "false"
+          );
+
+
+          document.body.style.overflow =
+            "hidden";
+
+
+          event.stopPropagation();
+
+        }
+      );
+
+    });
+
+
+  function closeLightbox() {
+
+    lightbox.classList.remove(
+      "active"
+    );
+
+
+    lightbox.setAttribute(
+      "aria-hidden",
+      "true"
+    );
+
+
+    lightboxImage.src = "";
+
+
+    document.body.style.overflow =
+      "";
+
+  }
+
+
+  close.addEventListener(
+    "click",
+    closeLightbox
+  );
+
+
+  lightbox.addEventListener(
+    "click",
+    function(event) {
+
+      if (
+        event.target === lightbox
+      ) {
+
+        closeLightbox();
+
+      }
+
+    }
+  );
+
+
+  document.addEventListener(
+    "keydown",
+    function(event) {
+
+      if (
+        event.key === "Escape"
+      ) {
+
+        closeLightbox();
+
+      }
+
+    }
+  );
+
+}
+
+
+/* =====================================================
+   启动
+===================================================== */
+
+document.addEventListener(
+  "DOMContentLoaded",
+  renderResume
+);
+
+</script>
+
+</body>
+</html>
